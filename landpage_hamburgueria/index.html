@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamburgueria - Ativ 2 FRONT END</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-light">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary bg-dark fixed-top border-bottom border-secondary-subtle" >
+            <div class="container-fluid">
+                <a href="#" class="navbar-brand fw-bold">AQUELA HAMBURGUERIA</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Navegação, mano!">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="container-fluid d-flex justify-content-center align-items-center ">
+                    <img src="images/icons8-hamburger-94.png" alt="Burgao" id="burgao" class="img-fluid d-none d-sm-block" >
+                </div>
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><a href="#" class="navbar-brand fw-bold">AQUELA HAMBURGUERIA</a></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end align-items-center flex-grow-1 pe-3 gap-3">
+                        <li class="nav-item">
+                            <a href="#entradas" class="nav-link" aria-current="page">Entradas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#pratos" class="nav-link">Pratos Principais</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#sobremesas" class="nav-link">Sobremesas</a>
+                        </li>
+                        </ul>
+                    </div>
+                    </div>
+                
+                
+            </div>
+        </nav>
+    </header>
+    <main class="py-5 text-center">
+        <section class="hero-section min-vh-100 d-flex align-items-center pt-5">
+            <div class="col-12 col-lg-6 offset-lg-3">
+                <div class="py-5">
+                    <img src="images/386338382_18386493763014304_3601172369129547318_n-1-1024x768.jpg" alt="" class="img-fluid rounded-4 h-100 mb-4" style="min-height: 400px;">
+                </div>
+            </div>
+        </section>
+        <div class="container-fluid py-5" id="entradas">
+            <h1>Entradas</h1>
+        </div>
+        <div class="container d-flex justify-content-center align-items-center flex-wrap gap-4">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4">
+                <div class="card mb-3" style="width: 18rem;">
+                    <img src="images/entradas/images.jpeg" class="card-img-top" style="width: 286px; height: 200px;" alt="Onion-Rings">
+                    <div class="card-body">
+                        <h5 class="card-title">Onion-Rings</h5>
+                        <p class="card-text">R$ 25,00</p>
+                        <span class="badge text-bg-warning">Destaque da Casa</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card mb-3" style="width: 18rem;">
+                    <img src="images/entradas/dadinho-de-tapioca-da-mamae-fitness-5fdcff527a0bb.jpg" class="card-img-top" style="width: 286px; height: 200px;" alt="Dadinho-de-Tapioca">
+                    <div class="card-body">
+                        <h5 class="card-title">Dadinho-de-Tapioca</h5>
+                        <p class="card-text">R$ 25,00</p>
+                        <span class="badge text-bg-warning">Destaque da Casa</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card mb-3" style="width: 18rem;">
+                    <img src="images/entradas/espetinho-de-legumes-e-cogumelos.png" class="card-img-top" alt="Espetinho-Vegano" style="width: 286px; height: 200px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Espetinho-Vegano</h5>
+                        <p class="card-text">R$ 5,00</p>
+                        <span class="badge text-bg-success">Vegano</span>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="container-fluid py-5" id="pratos">
+            <h1>Pratos Principais</h1>
+        </div>
+        <div class="container d-flex justify-content-center align-items-center flex-wrap gap-4">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card mb-3" style="width: 18rem;">
+                        <img src="images/pratos principais/hRlvrKW3MG3ZXGn3QJHKQMPcKhQiswkthCWs6UIQ.png" class="card-img-top" style="width: 286px; height: 200px;" alt="X-Burguer">
+                        <div class="card-body">
+                            <h5 class="card-title">X-Burguer</h5>
+                            <p class="card-text">R$ 25,00</p>
+                            <span class="badge text-bg-warning">Destaque da Casa</span>
+                        </div>
+                    </div>
+                    <div class="card mb-3"" style="width: 18rem;">
+                        <img src="images/pratos principais/big_2.jpg" class="card-img-top" style="width: 286px; height: 200px;" alt="Duplo-X-Burguer">
+                        <div class="card-body">
+                            <h5 class="card-title">Duplo-X-Burguer</h5>
+                            <p class="card-text">R$ 40,00</p>
+                            <span class="badge text-bg-warning">Destaque da Casa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card mb-3"" style="width: 18rem;">
+                        <img src="images/pratos principais/Crispy-Chicken-Burger.jpg" class="card-img-top" style="width: 286px; height: 200px;" alt="Crispy-Chicken-Burger">
+                        <div class="card-body">
+                            <h5 class="card-title">Crispy-Chicken-Burger</h5>
+                            <p class="card-text">R$ 35,00</p>
+                            <span class="badge text-bg-warning">Destaque da Casa</span>
+                        </div>
+                    </div>
+                    <div class="card mb-3"" style="width: 18rem;">
+                        <img src="images/pratos principais/images2.jpeg" class="card-img-top" style="width: 286px; height: 200px;" alt="X-Bacon">
+                        <div class="card-body">
+                            <h5 class="card-title">X-Bacon</h5>
+                            <p class="card-text">R$ 30,00</p>
+                            <span class="badge text-bg-warning">Destaque da Casa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card mb-3" style="width: 18rem;">
+                        <img src="images/pratos principais/hamburguer-vegetariano-close-up-na-tabua_23-2148784533.jpeg" class="card-img-top" alt="Hamburguer-Vegano" style="width: 286px; height: 200px;">
+                        <div class="card-body">
+                            <h5 class="card-title">Hamburguer-Vegano</h5>
+                            <p class="card-text">R$ 15,00</p>
+                            <span class="badge text-bg-success">Vegano</span>
+                        </div>
+                    </div>
+                    <div class="card mb-3" style="width: 18rem;">
+                        <img src="images/pratos principais/106685.jpeg" class="card-img-top" alt="X-Egg" style="width: 286px; height: 200px;">
+                        <div class="card-body">
+                            <h5 class="card-title">X-Egg</h5>
+                            <p class="card-text">R$ 30,00</p>
+                            <span class="badge text-bg-warning">Destaque da Casa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid py-5" id="sobremesas">
+            <h1>Sobremesas</h1>
+        </div>
+        <div class="container d-flex justify-content-center align-items-center flex-wrap gap-4">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4">
+                <div class="card mb-3" style="width: 18rem;">
+                    <img src="images/sobremesas/batata.jpeg" class="card-img-top" style="width: 286px; height: 200px;" alt="Batata-Recheada">
+                    <div class="card-body">
+                        <h5 class="card-title">Batata-Recheada</h5>
+                        <p class="card-text">R$ 15,00</p>
+                        <span class="badge text-bg-warning">Destaque da Casa</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card mb-3" style="width: 18rem;">
+                    <img src="images/sobremesas/sorvete.jpeg" class="card-img-top" style="width: 286px; height: 200px;" alt="Sorvete">
+                    <div class="card-body">
+                        <h5 class="card-title">Sorvete</h5>
+                        <p class="card-text">R$ 5,00</p>
+                        <span class="badge text-bg-warning">Destaque da Casa</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card mb-3" style="width: 18rem;">
+                    <img src="images/sobremesas/pave_vegano.jpeg" class="card-img-top" alt="Pave-Vegano" style="width: 286px; height: 200px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Pave-Vegano</h5>
+                        <p class="card-text">R$ 10,00</p>
+                        <span class="badge text-bg-success">Vegano</span>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-light text-dark text-center py-3">
+        <p class="mb-5">&copy; 2024 Aquela Hamburgueria. Todos os direitos reservados. <span style="color: green;">Imagens meramente ilustrativas</span></p>
+        <div class="container">
+            <h5>
+                Horário de Funcionamento:
+                <br> 
+                8:00 às 22:00
+            </h5>
+        </div>
+        <div class="container">
+            <h6>
+                Endereço:
+                <br>
+                Rua dos Burgers, 123 - Cidade dos Hambúrgueres.
+            </h6>
+        </div>
+
+    </footer> 
+</body>
+</html>
